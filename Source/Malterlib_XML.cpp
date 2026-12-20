@@ -129,7 +129,7 @@ namespace NMib::NXML
 		return _pNode->FirstChildElement(_Child.f_GetStr());
 	}
 
-	CXMLNode const *CXMLDocument::fs_GetChildNode(CXMLNode const *_pNode, CStr const &_Child)
+	CXMLNode const *CXMLDocument::fs_GetChildNode(DMibReturnsReachable() CXMLNode const *_pNode, CStr const &_Child)
 	{
 		return _pNode->FirstChildElement(_Child.f_GetStr());
 	}
@@ -233,7 +233,7 @@ namespace NMib::NXML
 			return _pLastIter->NextSibling();
 	}
 
-	CXMLNode const *CXMLDocument::fs_Iterate(CXMLNode const *_pNode, CXMLNode const *_pLastIter)
+	CXMLNode const *CXMLDocument::fs_Iterate(DMibReturnsReachable() CXMLNode const *_pNode, DMibReturnsReachable() CXMLNode const *_pLastIter)
 	{
 		if (!_pLastIter)
 			return _pNode->FirstChild();

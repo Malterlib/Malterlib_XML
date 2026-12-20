@@ -6,7 +6,7 @@
 namespace NMib::NXML
 {
 	template <typename t_CType>
-	CXMLDocument::TCNodeIterator<t_CType>::TCNodeIterator(t_CType *_pNode)
+	CXMLDocument::TCNodeIterator<t_CType>::TCNodeIterator(DMibKeepsArgument t_CType *_pNode)
 	{
 		m_pToIterate = _pNode;
 		m_pCurrent = CXMLDocument::fs_Iterate(_pNode, nullptr);

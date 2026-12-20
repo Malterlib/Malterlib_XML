@@ -38,7 +38,7 @@ namespace NMib::NXML
 		template <typename t_CType>
 		struct TCNodeIterator
 		{
-			TCNodeIterator(t_CType *_pNode);
+			TCNodeIterator(DMibKeepsArgument t_CType *_pNode);
 			TCNodeIterator &operator ++ ();
 			operator t_CType * () const;
 			t_CType *operator -> () const;
@@ -69,7 +69,7 @@ namespace NMib::NXML
 		static EXMLNodeType fs_GetNodeType(CXMLNode const *_pNode);
 
 		static CXMLNode *fs_Iterate(CXMLNode *_pNode, CXMLNode *_pLastIter = nullptr);
-		static CXMLNode const *fs_Iterate(CXMLNode const *_pNode, CXMLNode const *_pLastIter = nullptr);
+		static CXMLNode const *fs_Iterate(DMibReturnsReachable() CXMLNode const *_pNode, DMibReturnsReachable() CXMLNode const *_pLastIter = nullptr);
 
 		static CXMLElement *fs_CreateElement(CXMLNode *_pParent, NStr::CStr const &_Name);
 
@@ -79,7 +79,7 @@ namespace NMib::NXML
 		static NStr::CStr fs_GetAttribute(CXMLElement const *_pParent, NStr::CStr const &_Name);
 
 		static CXMLNode *fs_GetChildNode(CXMLNode *_pNode, NStr::CStr const &_Child);
-		static CXMLNode const *fs_GetChildNode(CXMLNode const *_pNode, NStr::CStr const &_Child);
+		static CXMLNode const *fs_GetChildNode(DMibReturnsReachable() CXMLNode const *_pNode, NStr::CStr const &_Child);
 
 		CXMLElement *f_CreateDefaultDocument(NStr::CStr const &_RootElementName, ch8 const *_pDeclaration = nullptr);
 
