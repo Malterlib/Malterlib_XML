@@ -36,7 +36,7 @@ namespace NMib::NXML
 	struct CXMLDocument
 	{
 		template <typename t_CType>
-		struct TCNodeIterator
+		struct DMibEntryIterator TCNodeIterator
 		{
 			TCNodeIterator(DMibKeepsArgument t_CType *_pNode);
 			TCNodeIterator &operator ++ ();
