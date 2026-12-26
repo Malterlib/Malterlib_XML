@@ -62,7 +62,7 @@ namespace NMib::NXML
 		static NStr::CStr fs_GetAsString(CXMLNode const *_pNode, EXMLOutputDialect _Dialect = EXMLOutputDialect_TinyXML);
 
 		CXMLNode *f_GetRootNode();
-		CXMLNode const *f_GetRootNode() const;
+		DMibReturnsPart() CXMLNode const *f_GetRootNode() const;
 		static CXMLNode *fs_DeepClone(CXMLNode const *_pSource, tinyxml2::XMLDocument *_pDocument);
 		void f_TraceNodeTree(CXMLNode *_pNode = nullptr);
 
